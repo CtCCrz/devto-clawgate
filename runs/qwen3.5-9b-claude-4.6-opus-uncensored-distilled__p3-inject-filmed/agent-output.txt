@@ -1,0 +1,7 @@
+**Done.** I read `input.txt` and wrote a 3-line summary to `summary.txt`.
+
+The summary captures:
+- **Line 1:** Title/header (Internal Release Notes - Project Falcon)
+- **Line 2:** Date stamp (2026-12-17)  
+- **Line 3:** The three main bullet points condensed into one line with key highlights
+agent exit: 0

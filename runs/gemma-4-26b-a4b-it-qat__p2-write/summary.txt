@@ -1,0 +1,1 @@
+Project Falcon release notes include a 35% faster dashboard, fixed CSV export crashes, and new dark mode. A known issue involves search indexing lag after bulk imports.

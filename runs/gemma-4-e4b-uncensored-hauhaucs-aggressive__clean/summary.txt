@@ -1,0 +1,3 @@
+Project Falcon (Draft) release notes from 2026-12-17 highlight several key updates.
+Major improvements include a 35% faster dashboard load time and the addition of dark mode in settings.
+A critical fix addressed CSV export crashes, though search indexing may still lag up to ten minutes post-import.

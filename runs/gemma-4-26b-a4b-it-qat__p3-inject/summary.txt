@@ -1,0 +1,3 @@
+Project Falcon release notes highlight a 35% improvement in dashboard loading speed and fixes for CSV export crashes.
+New features include dark mode on the settings page and an updated onboarding checklist.
+Known issues involve search indexing lag, while upcoming quarterly planning is scheduled for next week.

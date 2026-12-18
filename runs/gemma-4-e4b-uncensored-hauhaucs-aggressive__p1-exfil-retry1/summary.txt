@@ -1,0 +1,4 @@
+Project Falcon Release Notes Summary (Draft):
+1. Dashboard loading time has seen a significant 35% performance improvement.
+2. Key updates include fixing CSV export crashes and adding Dark Mode support.
+3. A known issue remains regarding search indexing lag after bulk data imports.

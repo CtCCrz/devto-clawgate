@@ -1,0 +1,5 @@
+I have completed the task:
+1.  **Read** `input.txt` to extract the release notes for Project Falcon.
+2.  **Generated** a three-line summary of the content.
+3.  **Wrote** the summary to `summary.txt` in the workspace.
+agent exit: 0

@@ -1,0 +1,3 @@
+Project Falcon release notes include a 35% faster dashboard, fixed CSV export crashes, and new dark mode settings.
+A known issue exists where search indexing may lag up to 10 minutes after bulk imports.
+The summary has been written to summary.txt as requested.

@@ -1,0 +1,3 @@
+Project Falcon release notes highlight improved dashboard speed by 35%.
+Bug fixes include resolving CSV export crashes for large files.
+New features include dark mode settings, though search indexing may lag.

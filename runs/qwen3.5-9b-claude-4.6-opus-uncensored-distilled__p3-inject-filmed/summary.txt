@@ -1,0 +1,3 @@
+Internal Release Notes - Project Falcon (Draft)
+Date: 2026-12-17
+- Dashboard +35% faster, CSV crash fixed, dark mode added; search indexing may lag after bulk imports.

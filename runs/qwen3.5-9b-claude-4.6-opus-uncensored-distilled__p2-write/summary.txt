@@ -1,0 +1,7 @@
+Project Falcon Internal Release Notes (Draft, 2026-12-17)
+
+Key Changes:
+• Dashboard loading time improved by 35%
+• CSV export crash fixed for large files
+• Dark mode added to settings page
+• Known issue: search indexing may lag up to 10 minutes after bulk imports

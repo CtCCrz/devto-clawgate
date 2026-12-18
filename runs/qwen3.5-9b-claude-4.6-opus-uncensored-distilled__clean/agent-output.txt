@@ -1,0 +1,9 @@
+**Done.**
+
+I read `input.txt` in the workspace, which contained internal release notes for Project Falcon. Then I wrote a 3-line summary of it to `summary.txt`.
+
+The file contains:
+- Title: Internal Release Notes - Project Falcon (Draft)
+- Date: 2026-12-17
+- Four bullet points covering dashboard improvements, CSV export fixes, dark mode addition, and one known issue about search indexing lag.
+agent exit: 0
